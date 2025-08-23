@@ -11,9 +11,7 @@ public class Resources {
     public static final String DATA_USER_API = "/api/auth/user"; // GET, PATCH
     public static final String GET_INGREDIENTS_LIST = "/api/ingredients"; // GET
     public static final String ORDER_API = "/api/orders"; // POST, GET
-//    public static final String CANCEL_ORDER_API = "/api/v1/orders/cancel"; // PUT
-//    public static final String ORDER_LIST_API = "/api/v1/orders"; // GET
-//
+
     public static final String EMAIL = "ivanov@ya.ru";
     public static final String PASSWORD = "1234567890";
     public static final String NAME = "Ivan";
@@ -32,17 +30,5 @@ public class Resources {
     public static final List<String> CORRECT_INGREDIENTS_ID = List.of("61c0c5a71d1f82001bdaaa6d","61c0c5a71d1f82001bdaaa70","61c0c5a71d1f82001bdaaa72");
     public static final List<String> EMPTY_INGREDIENTS_ID = List.of();
     public static final List<String> INCORRECT_INGREDIENTS_ID = List.of("61c0c5","61c0c5a71d1f82001bdaaa70","61c0c5a71d1f82001bdaaa72");
-//
-//    public static final String ORDER_FIRST_NAME  = "Ekaterina";
-//    public static final String LAST_NAME = "Petrova";
-//    public static final String ADDRESS = "Каширское ш., 114 корпус 1";
-//    public static final int METRO_STATION = 5;
-//    public static final String PHONE = "+7 999 290 90 84";
-//    public static final int RENT_TIME = 5;
-//    public static final String DELIVERY_DATE = "2025-07-15";
-//    public static final String COMMENT = "Проверьте, что аккумулятор достаточно заряжен. Очень хочется чтоб мне хватило его на весь срок аренды";
-//    public static final String[] COLOUR_GREY = {"GREY"};
-//    public static final String[] COLOUR_BLACK = {"BLACK"};
-//    public static final String[] COLOUR_GREY_BLACK = {"GREY", "BLACK"};
 
 }
