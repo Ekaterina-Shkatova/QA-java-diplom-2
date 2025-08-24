@@ -1,0 +1,34 @@
+package burgerstest;
+
+import java.util.List;
+
+public class Resources {
+
+    public static final String BASE_URL = "https://stellarburgers.nomoreparties.site";
+    public static final String CREATE_USER_API = "/api/auth/register"; // POST
+    public static final String DELETE_USER_API = "/api/auth/user"; // DELETE
+    public static final String LOGIN_USER_API = "/api/auth/login"; // POST
+    public static final String DATA_USER_API = "/api/auth/user"; // GET, PATCH
+    public static final String GET_INGREDIENTS_LIST = "/api/ingredients"; // GET
+    public static final String ORDER_API = "/api/orders"; // POST, GET
+
+    public static final String EMAIL = "ivanov@ya.ru";
+    public static final String PASSWORD = "1234567890";
+    public static final String NAME = "Ivan";
+
+    public static final String EMAIL_SECOND_USER = "ivanov2@ya.ru";
+    public static final String PASSWORD_SECOND_USER = "0987654321";
+    public static final String NAME_SECOND_USER = "Ivan2";
+
+    public static final String NEW_EMAIL = "ivanov_new@ya.ru";
+    public static final String NEW_PASSWORD = "123123123";
+    public static final String NEW_NAME = "Ivan_New";
+
+    public static final String INCORRECT_EMAIL = "ivanov_wrong@ya.ru";
+    public static final String INCORRECT_PASSWORD = "333444222";
+
+    public static final List<String> CORRECT_INGREDIENTS_ID = List.of("61c0c5a71d1f82001bdaaa6d","61c0c5a71d1f82001bdaaa70","61c0c5a71d1f82001bdaaa72");
+    public static final List<String> EMPTY_INGREDIENTS_ID = List.of();
+    public static final List<String> INCORRECT_INGREDIENTS_ID = List.of("61c0c5","61c0c5a71d1f82001bdaaa70","61c0c5a71d1f82001bdaaa72");
+
+}
